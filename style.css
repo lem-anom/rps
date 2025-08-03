@@ -1,0 +1,112 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Courier New', Courier, monospace;
+
+}
+
+.mainContainer {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 100vw;
+    background-color: lightcyan;
+    gap: 20px;
+
+
+}
+
+.topBar {
+    display: flex;
+    align-items: center;
+    background: linear-gradient(70deg, lightcyan, rgb(53, 107, 114) );
+    gap: 15px;
+    
+
+}
+.scoreContainer {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 20px auto;
+}
+
+.scoreContainer p {
+    font-size: 20px;
+
+}
+.buttonContainer {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    
+}
+
+.buttonContainer button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    color: lightcyan;
+    background-color: rgb(53, 107, 114);
+    font-size: 2em;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    box-shadow: 0 0 0 transparent;
+    
+
+}
+.buttonContainer button:hover {
+    transform: scale(1.2);
+    background-color: lightcyan;
+    color: rgb(53, 107, 114);
+    box-shadow: 0 0 10px 5px rgb(53, 107, 114);
+    
+
+}
+
+.gameContainer {
+    width: 80%;
+    height: 50%;
+    margin: 20px auto;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+
+}
+
+
+.miniGameContainer {
+    display: flex;
+    flex-direction: column;
+    outline: 2px solid black;
+    height: 70%;
+    width: 40%;
+    background-color: snow;
+    border-radius: 8px;
+    
+}
+.miniNameContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background: rgb(53, 107, 114);
+    height: 10%;
+    color: lightcyan;
+}
+
+.miniImageContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90%
+}
+
+
+.resultContainer {
+    display: flex;
+    justify-content: center;
+}
